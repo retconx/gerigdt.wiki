@@ -4,7 +4,7 @@
 
 * [Allgemeine Einstellungen](https://github.com/retconx/gerigdt/wiki/B%29-Allgemeine-Einstellungen)
 
-* [Nutzung](https://github.com/retconx/gerigdt/wiki/C%29-Nutzung)
+* [Anwendung](https://github.com/retconx/gerigdt/wiki/C%29-Anwendung)
 
 ![screenshotMacOs](https://user-images.githubusercontent.com/97043467/236504441-10b75df8-dc36-4ee5-8ca4-fe5352bf6102.png)
 

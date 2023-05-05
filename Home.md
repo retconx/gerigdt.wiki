@@ -1,1 +1,1 @@
-**Willkommen im GeriGDT Wiki!**
+**Willkommen im GeriGDT Wiki**

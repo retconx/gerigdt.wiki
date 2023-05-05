@@ -16,7 +16,7 @@ Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebi
 # 3. GDT-Einstellungen
 Die GDT-Einstellungen in GeriGDT müssen für eine funktionierende Kommunikation entsprechend den Einstellungen im Praxisverwaltungssystem vorgenommen werden.
 ## GDT-ID des Praxisverwaltungssystems
-Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräte /-Software eindeutig sein muss
+Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein muss
 ## Austauschverzeichnisse
 Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
 ## Praxisverwaltungssystem-Kürzel für Austauschdateien

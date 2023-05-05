@@ -5,7 +5,7 @@ Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte Geri
 ## Windows
 https://github.com/retconx/gerigdt/releases: GeriGDT.zip
 ## MacOS
-√: GeriGDT.app.zip
+https://github.com/retconx/gerigdt/releases: GeriGDT.app.zip
 
 # 2. Zip-Dateien entpacken
 ## Windows

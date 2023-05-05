@@ -7,3 +7,8 @@ Verzeichnis, in das die Assessments gespeichert werden bei zukünftigen Dokument
 
 ## Vorherige Dokumentation laden
 Bei gesetztem Häkchen sucht GeriGDT nach dem Programmstart im oben angegebenen Archivierungsverzeichnis, ob frühere Assessments zum Vor-Ausfüllen des Assessmentformulars zur Verfügung stehen.
+
+#PDF-Erstellung
+## PDF erstellen und per GDT übertragen
+
+## Größe/Gewicht zur BMI-Berchung übernehmen

@@ -1,11 +1,23 @@
 # 1. Release-Download:
-## Windows:
+## Windows
 GeriGDT.zip
-## MacOS:
+## MacOS
 GeriGDT.app.zip
 
 # 2. Zip-Dateien entpacken
-## Windows:
+## Windows
 Zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt.exe" gestartet werden.
-## MacOS:
+## MacOS
 Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebigen Ordner kopiert werden, z. B. "Programme".
+
+# 3. GDT-Einstellungen
+Die GDT-Einstellungen in GeriGDT müssen für eine funktionierende Kommunikation entsprechend den Einstellungen im Praxisverwaltungssystem vorgenommen werden.
+## GDT-ID des Praxisverwaltungssystems
+Aus acht Zeichen bestehende ID, die innerhalb der in der Praxis verwendeten GDT-Geräte /-Software eindeutig sein muss
+## Austauschverzeichnisse
+Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
+## Praxisverwaltungssystem-Kürzel für Austauschdateien
+Aus vier Zeichen bestehendes Kürzel, das für die Benennung der GDT-Dateien benutzt nach dem folgenden Schema wird:
+_<Empfängerkürzel><Senderkürzel.gdt_
+## Zeichensatz
+Auswahl aus drei zur Verfügung stehenden Zeichensatzcodierungen

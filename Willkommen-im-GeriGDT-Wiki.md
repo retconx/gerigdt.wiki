@@ -1,1 +1,0 @@
-[Download und Einrichtung](https://github.com/retconx/gerigdt.wiki.git)

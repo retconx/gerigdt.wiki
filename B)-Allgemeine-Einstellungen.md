@@ -12,7 +12,7 @@ Bei gesetztem Häkchen sucht GeriGDT nach dem Programmstart im oben angegebenen 
 ## PDF erstellen und per GDT übertragen
 Bei gesetztem Häkchen erstellt GeriGDT ein A4-seitiges PDF-Dokument des Assessments und übergibt dieses per GDT mit dem Namen „Geriatrisches Basisassessment“ (GDT-Feldkennung 6204) an das Praxisverwaltungssystem (PVS). 
 
-## Größe/Gewicht zur BMI-Berchung übernehmen
+## Größe/Gewicht zur BMI-Berechnung übernehmen
 Falls vom PVS bei der Untersuchungsanforderung Körpergröße und -gewicht übermittelt werden (GDT-Feldkennungen 3622 und 3623) werden diese bei gesetztem Häkchen zur Berechnung des Body-Mass-Index (BMI) verwendet und auf dem PDF-Dokument angezeigt.
 
 ## Beispiel

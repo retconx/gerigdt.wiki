@@ -4,7 +4,7 @@
 
 * [Allgemeine Einstellungen](https://github.com/retconx/gerigdt/wiki/Allgemeine-Einstellungen)
 
-* [Benutzer verwalten](https://github.com/retconx/gerigdt/wiki/Benutzer-verwalten)
+* [BenutzerInnen verwalten](https://github.com/retconx/gerigdt/wiki/BenutzerInnen-verwalten)
 
 * [Anwendung](https://github.com/retconx/gerigdt/wiki/Anwendung)
 

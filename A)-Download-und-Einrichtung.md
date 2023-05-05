@@ -15,6 +15,8 @@ Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebi
 
 # 3. GDT-Einstellungen
 Die GDT-Einstellungen in GeriGDT müssen für eine funktionierende Kommunikation entsprechend den Einstellungen im Praxisverwaltungssystem (PVS) vorgenommen werden.
+Tipp für T2med-NutzerInnen: In der Geräteverwaltung Betriebsmodus "Start bei erster Messung" auswählen
+
 ## GDT-ID des PVS
 Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein muss
 ## Austauschverzeichnisse

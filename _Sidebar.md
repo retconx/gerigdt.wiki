@@ -1,3 +1,0 @@
-sss
-ssss
-qqqq

@@ -14,3 +14,7 @@ Bei gesetztem Häkchen erstellt GeriGDT ein A4-seitiges PDF-Dokument des Assessm
 
 ## Größe/Gewicht zur BMI-Berchung übernehmen
 Falls vom PVS bei der Untersuchungsanforderung Körpergröße und -gewicht übermittelt werden (GDT-Feldkennungen 3622 und 3623) werden diese bei gesetztem Häkchen zur Berechnung des Body-Mass-Index (BMI) verwendet und auf dem PDF-Dokument angezeigt.
+
+## Beispiel
+![allgemeineEinstellungen](https://user-images.githubusercontent.com/97043467/236494188-6dd79af4-7cdc-4854-a48b-cf311f5dfcff.png)
+

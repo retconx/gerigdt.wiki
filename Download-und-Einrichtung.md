@@ -13,6 +13,8 @@ Zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann Ge
 ## MacOS
 Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebigen Ordner kopiert werden, z. B. "Programme".
 
+**Ein Installationsprozess ist nicht erforderlich.**
+
 # 3. GDT-Einstellungen
 Die GDT-Einstellungen in GeriGDT müssen für eine funktionierende Kommunikation entsprechend den Einstellungen im Praxisverwaltungssystem (PVS) vorgenommen werden.
 <br />Tipp für T2med-NutzerInnen: In der Geräteverwaltung Betriebsmodus "Start bei erster Messung" auswählen

@@ -1,7 +1,7 @@
 ## GDT-Feldkennungen
 Zur Übermittlung des Assessments an das Praxisverwaltungssystem verwendet GeriGDT die folgenden spezifischen GDT-Feldkennungen (GDT-Version 2.1):
 * 8402: ALLG00 (gerätespezifisches Kennfeld)
-* 8410: Testament des jeweiligen Einzeltests
+* 8410: Testident des jeweiligen Einzeltests
 * 8411: Bezeichnung des jeweiligen Einzeltests
 * 8420: Ergebnis des jeweiligen Einzeltests
 * 8421: Einheit des jeweiligen Einzeltests (z. B. " von 10 Punkten")

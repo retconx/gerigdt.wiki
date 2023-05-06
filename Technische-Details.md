@@ -10,10 +10,17 @@ Zur Übermittlung des Assessments an das Praxisverwaltungssystem verwendet GeriG
 * 6221: Ergebnis Kognitive Funktion (Fremdbefund)
 * 6221: Ergebnis Pflegegrad (Fremdbefund)
 
+## Benutzerspezifische Einstellungen - config.ini
+Damit benutzerspezifischen Einstellungen wie beispielsweise die GDT-Schnittstellenkonfiguration durch ein GeriGDT-Update nicht verloren gehen, werden diese in der Datei config.ini außerhalb des Programmordners bzw. des, .app-Bundles gesichert:
+* C:\Users\<Username>\AppData\Local\gerigdt\config.ini (Windows)
+* /Users/<Username>/.config/gerigdt/config.ini (MacOS)
+
 ## Deinstallation von GeriGDT
 Da kein Installationsprozess erfolgt, kann GeriGDT sehr einfach durch
 * Löschen des Programmordners (Windows) bzw. des .app-Bundels (MacOS),
 * Löschen des im Menüpunkt "Allgemeine Einstellungen" festgelegten Archivierungsverzeichnisses sowie
-* Löschen der Datei "config.ini" entfernt werden. Diese befindet sich im Verzeichnis:
+* Löschen der Datei "config.ini" vollständig entfernt werden. Diese befindet sich im Verzeichnis:
   * C:\Users\<Username>\AppData\Local\gerigdt (Windows)
   * /Users/<Username>/.config/gerigdt (MacOS)
+
+Die Datei config.ini enthält die benutzerspezifischen Einstellungen. 

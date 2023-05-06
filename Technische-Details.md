@@ -21,6 +21,6 @@ Da kein Installationsprozess erfolgt, kann GeriGDT sehr einfach durch
 * Löschen des im Menüpunkt "Allgemeine Einstellungen" festgelegten Archivierungsverzeichnisses sowie
 * Löschen der Datei "config.ini" vollständig entfernt werden. Diese befindet sich im Verzeichnis:
   * %localappdata%\gerigdt (Windows)
-  * /Users/#x003c;Username>/.config/gerigdt (MacOS)
+  * /Users/&#x003c;Username>/.config/gerigdt (MacOS)
 
 Die Datei config.ini enthält die benutzerspezifischen Einstellungen. 

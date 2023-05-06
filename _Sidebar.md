@@ -1,5 +1,7 @@
 # Inhalt
 
+* [Startseite](https://github.com/retconx/gerigdt/wiki)
+
 * [Download und Einrichtung](https://github.com/retconx/gerigdt/wiki/Download-und-Einrichtung)
 
 * [Allgemeine Einstellungen](https://github.com/retconx/gerigdt/wiki/Allgemeine-Einstellungen)

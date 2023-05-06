@@ -10,11 +10,11 @@ https://github.com/retconx/gerigdt/releases/download/v3.3.0/GeriGDT.app.zip
 # 2. Zip-Dateien entpacken
 ## Windows
 Zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt.exe" gestartet werden.
-**Ein Installationsprozess ist nicht erforderlich.**
+<br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 ## MacOS
 Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebigen Ordner kopiert werden, z. B. "Programme".
-**Ein Installationsprozess ist nicht erforderlich.**
+<br />**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. GDT-Einstellungen
 Die GDT-Einstellungen in GeriGDT müssen für eine funktionierende Kommunikation entsprechend den Einstellungen im Praxisverwaltungssystem (PVS) vorgenommen werden.

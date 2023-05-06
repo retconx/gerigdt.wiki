@@ -18,7 +18,7 @@ Damit benutzerspezifischen Einstellungen wie beispielsweise die GDT-Schnittstell
 ## Deinstallation von GeriGDT
 Da kein Installationsprozess erfolgt, kann GeriGDT sehr einfach durch
 * Löschen des Programmordners (Windows) bzw. des .app-Bundels (MacOS),
-* Löschen des im Menüpunkt "Allgemeine Einstellungen" festgelegten Archivierungsverzeichnisses sowie
+* Löschen des im Einstellungsmenüpunkt "Allgemeine Einstellungen" festgelegten Archivierungsverzeichnisses sowie
 * Löschen der Datei "config.ini" vollständig entfernt werden. Diese befindet sich im Verzeichnis:
   * %localappdata%\gerigdt (Windows)
   * /Users/&#x003c;Username&#x003e;/.config/gerigdt (MacOS)

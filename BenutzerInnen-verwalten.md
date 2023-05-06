@@ -1,4 +1,4 @@
-## Einstellungsmenü "Benutzer verwalten"
+## Einstellungsmenü "BenutzerInnen verwalten"
 Über diesen Menüpunkt können bis zu fünf BenutzerInnen mit einem Kürzel angelegt werden. Diese stehen auf dem Assessmentformular in der Combobox "Dokumentiert von" zur Auswahl und werden mit dem Assessment an das Praxisverwaltungssystem übermittelt.
 
 ## Beispiel

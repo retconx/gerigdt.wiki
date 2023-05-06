@@ -13,7 +13,8 @@ Bei gesetztem Häkchen erstellt GeriGDT ein A4-seitiges PDF-Dokument des Assessm
 
 ## Größe/Gewicht zur BMI-Berechnung übernehmen
 Falls vom PVS bei der Untersuchungsanforderung Körpergröße und -gewicht übermittelt werden (GDT-Feldkennungen 3622 und 3623) werden diese bei gesetztem Häkchen zur Berechnung des Body-Mass-Index (BMI) verwendet und auf dem PDF-Dokument angezeigt.
-<br /><br />* Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Menüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann. Der Lizenzschlüssel kann per E-Mail unter [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20GeriGDT) angefordert werden. Bitte geben Sie in dieser E-Mail Ihre lebenslangen Arztnummer (LANR) und gerne auch Ihre Praxisadresse an.
+
+<br /><br />* Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann. Der Lizenzschlüssel kann per E-Mail unter [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20GeriGDT) angefordert werden. Bitte geben Sie in dieser E-Mail Ihre lebenslangen Arztnummer (LANR) und gerne auch Ihre Praxisadresse an.
  
 # Beispiel
 ![allgemeineEinstellungen](https://user-images.githubusercontent.com/97043467/236494188-6dd79af4-7cdc-4854-a48b-cf311f5dfcff.png)

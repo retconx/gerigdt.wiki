@@ -1,6 +1,3 @@
-**Wichtiger Hinweis:**
-Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte GeriGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird angezeigt.
-
 # 1. Release-Download:
 ## Windows
 https://github.com/retconx/gerigdt/releases/download/v3.3.0/GeriGDT.zip
@@ -17,7 +14,8 @@ Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebi
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. GDT-Einstellungen
-Die GDT-Einstellungen in GeriGDT müssen für eine funktionierende Kommunikation entsprechend den Einstellungen im Praxisverwaltungssystem (PVS) vorgenommen werden.
+**Wichtiger Hinweis:**Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte GeriGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird angezeigt.
+<br />Die GDT-Einstellungen in GeriGDT müssen für eine funktionierende Kommunikation entsprechend den Einstellungen im Praxisverwaltungssystem (PVS) vorgenommen werden.
 <br />Tipp für T2med-NutzerInnen: In der Geräteverwaltung Betriebsmodus "Start bei erster Messung" auswählen
 
 ## GDT-ID des PVS

@@ -26,6 +26,6 @@ Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
 Aus vier Zeichen bestehendes Kürzel, das für die Benennung der GDT-Dateien nach dem folgenden Schema verwendet wird:
 _<Empfängerkürzel><Senderkürzel>.gdt_
 ## Zeichensatz
-Auswahl aus drei zur Verfügung stehenden Zeichensatzcodierungen
+Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzcodierungen.
 ## Beispiel
 ![gdtEinstellungen](https://user-images.githubusercontent.com/97043467/236494012-96181a4f-4379-48c1-a1c6-fcad9a849ed6.png)

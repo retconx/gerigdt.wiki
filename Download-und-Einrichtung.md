@@ -24,7 +24,7 @@ Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Ger�
 Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
 ## PVS-Kürzel für Austauschdateien
 Aus vier Zeichen bestehendes Kürzel, das für die Benennung der GDT-Dateien benutzt nach dem folgenden Schema wird:
-_<Empfängerkürzel><Senderkürzel.gdt_
+_<Empfängerkürzel><Senderkürzel>.gdt_
 ## Zeichensatz
 Auswahl aus drei zur Verfügung stehenden Zeichensatzcodierungen
 ## Beispiel

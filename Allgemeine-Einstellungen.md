@@ -12,7 +12,7 @@ Bei gesetztem Häkchen sucht GeriGDT nach dem Programmstart im oben angegebenen 
 Bei gesetztem Häkchen erstellt GeriGDT ein A4-seitiges PDF-Dokument des Assessments und übergibt dieses per GDT mit dem Namen „Geriatrisches Basisassessment“ (GDT-Feldkennung 6204) an das Praxisverwaltungssystem (PVS). 
 
 ## Größe/Gewicht zur BMI-Berechnung übernehmen
-Falls vom PVS bei der Untersuchungsanforderung Körpergröße und -gewicht übermittelt werden (GDT-Feldkennungen 3622 und 3623), werden diese bei gesetztem Häkchen zur Berechnung des Body-Mass-Index (BMI) verwendet und auf dem PDF-Dokument angezeigt.
+Falls vom PVS bei der Untersuchungsanforderung Körpergröße und -gewicht übermittelt werden (GDT-Feldkennungen 3622 und 3623), werden diese bei gesetztem Häkchen zur Berechnung des Body-Mass-Index (BMI) verwendet und auf dem PDF-Dokument nach dem Geburtsdatum angezeigt.
 
 <br />&#x0020;
 > <sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann. Der Lizenzschlüssel kann per E-Mail unter [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20GeriGDT) angefordert werden. Bitte geben Sie in dieser E-Mail Ihre lebenslange Arztnummer (LANR) und gerne auch Ihre Praxisadresse an.

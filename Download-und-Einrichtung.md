@@ -14,4 +14,4 @@ Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebi
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen
-Nach dem ersten Starten von GeriGDT besteht die Möglichkeit, sämtliche Grundeinstellungen vorzunehmen. Siehe hierzu die folgenden Wiki-Punkte.
+Nach dem erstmaligen Start von GeriGDT besteht die Möglichkeit, sämtliche Grundeinstellungen vorzunehmen. Siehe hierzu die folgenden Wiki-Punkte.

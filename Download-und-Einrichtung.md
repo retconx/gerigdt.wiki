@@ -12,3 +12,6 @@ Zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann Ge
 ## MacOS
 Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebigen Ordner kopiert werden, z. B. "Programme".
 <br />**Ein Installationsprozess ist nicht erforderlich.**
+
+# 3. Grundeinstellungen
+Nach dem ersten Starten von GeriGDT besteht die Möglichkeit, sämtliche Grundeinstellungen vorzunehmen. Siehe hierzu die folgenden Wiki-Punkte.

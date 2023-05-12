@@ -1,8 +1,8 @@
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/gerigdt/releases/download/v3.5.0/GeriGDT.zip
+https://github.com/retconx/gerigdt/releases/download/v3.5.1/GeriGDT.zip
 ## MacOS
-https://github.com/retconx/gerigdt/releases/download/v3.5.0/GeriGDT.app.zip
+https://github.com/retconx/gerigdt/releases/download/v3.5.1/GeriGDT.app.zip
 
 # 2. Zip-Dateien entpacken
 ## Windows

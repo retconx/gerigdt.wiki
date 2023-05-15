@@ -6,7 +6,7 @@ Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
 Aus vier Zeichen bestehendes Kürzel, das für die Benennung der GDT-Dateien nach dem folgenden Schema verwendet wird: _<Empfängerkürzel><Senderkürzel>.gdt_
 <br />Für GeriGDT ist das Kürzel GERI voreingestellt. Das Praxis-EDV-Kürzel muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems eingetragen werden.
 # Zeichensatz
-Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzcodierungen.
+Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzcodierungen. Diese sollte entsprechend der Einstellung im Praxisverwaltungssystem gewählt werden, damit z. B. Umlaute korrekt dargestellt werden.
 <br /><br/>**Wichtiger Hinweis:** Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte GeriGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird gegebenenfalls angezeigt.
 
 # Beispiel

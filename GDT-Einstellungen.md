@@ -1,10 +1,10 @@
 # GDT-IDs
-Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein muss. Für GeriGDT ist die ID GERI_GDT voreingestellt.
+Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein muss. Für GeriGDT ist die ID GERI_GDT voreingestellt. Die Praxis-EDV-ID muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems eingetragen werden.
 # Austauschverzeichnisse
 Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
 # PVS-Kürzel für Austauschdateien
 Aus vier Zeichen bestehendes Kürzel, das für die Benennung der GDT-Dateien nach dem folgenden Schema verwendet wird: _<Empfängerkürzel><Senderkürzel>.gdt_
-<br />Für GeriGDT ist das Kürzel GERI voreingestellt.
+<br />Für GeriGDT ist das Kürzel GERI voreingestellt. Das Praxis-EDV-Kürzel muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems eingetragen werden.
 # Zeichensatz
 Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzcodierungen.
 <br /><br/>**Wichtiger Hinweis:** Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte GeriGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird gegebenenfalls angezeigt.

@@ -4,12 +4,12 @@
 
 # GDT-IDs
 Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein muss. Für GeriGDT ist die ID GERI_GDT voreingestellt.
-## Austauschverzeichnisse
+# Austauschverzeichnisse
 Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
-## PVS-Kürzel für Austauschdateien
+# PVS-Kürzel für Austauschdateien
 Aus vier Zeichen bestehendes Kürzel, das für die Benennung der GDT-Dateien nach dem folgenden Schema verwendet wird:
 _<Empfängerkürzel><Senderkürzel>.gdt_
-## Zeichensatz
+# Zeichensatz
 Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzcodierungen.
-## Beispiel
+# Beispiel
 ![gdtEinstellungen](https://user-images.githubusercontent.com/97043467/236494012-96181a4f-4379-48c1-a1c6-fcad9a849ed6.png)

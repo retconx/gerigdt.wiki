@@ -1,10 +1,9 @@
-# GDT-Einstellungen
 **Wichtiger Hinweis:** Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte GeriGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird angezeigt.
 <br /><br />Die GDT-Einstellungen in GeriGDT müssen für eine funktionierende Kommunikation entsprechend den Einstellungen im Praxisverwaltungssystem (PVS) vorgenommen werden.
 <br />Tipp für T2med-NutzerInnen: In der Geräteverwaltung Betriebsmodus "Start bei erster Messung" auswählen
 
-## GDT-ID des PVS
-Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein muss
+# GDT-IDs
+Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein muss. Für GeriGDT ist die ID GERI_GDT voreingestellt.
 ## Austauschverzeichnisse
 Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
 ## PVS-Kürzel für Austauschdateien

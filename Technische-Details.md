@@ -11,7 +11,7 @@ Zur Übermittlung des Assessments an das Praxisverwaltungssystem verwendet GeriG
 * 6221: Ergebnis Pflegegrad (Fremdbefund)
 
 ## Benutzerspezifische Einstellungen - config.ini
-Damit benutzerspezifischen Einstellungen wie beispielsweise die GDT-Schnittstellenkonfiguration durch ein GeriGDT-Update nicht verloren gehen, werden diese in der Datei config.ini außerhalb des Programmordners bzw. des .app-Bundles gesichert:
+Damit benutzerspezifischen Einstellungen wie beispielsweise die GDT-Schnittstellenkonfiguration durch ein Software-Update nicht verloren gehen, werden diese in der Datei config.ini außerhalb des Programmordners bzw. des .app-Bundles gesichert:
 * Windows: %localappdata%\gerigdt\config.ini
 * MacOS: /Users/&#x003c;Username&#x003e;/.config/gerigdt/config.ini
 

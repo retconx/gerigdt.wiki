@@ -15,3 +15,5 @@
 * [Technische Details](https://github.com/retconx/gerigdt/wiki/Technische-Details)
 
 * [Spezifische GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/Spezifische-GDT-Einstellungen)
+
+* [Kosten](https://github.com/retconx/gerigdt/wiki/Kosten)

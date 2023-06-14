@@ -10,5 +10,4 @@ Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzc
 <br /><br/>**Wichtiger Hinweis:** Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte GeriGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird gegebenenfalls angezeigt.
 
 # Beispiel
-![gdtEinstellungen](https://user-images.githubusercontent.com/97043467/236494012-96181a4f-4379-48c1-a1c6-fcad9a849ed6.png)
 ![Unbenannt](https://github.com/retconx/gerigdt/assets/97043467/a1d52037-41c8-4b69-aef5-62469a5b81a9)

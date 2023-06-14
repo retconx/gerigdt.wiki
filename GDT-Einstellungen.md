@@ -1,5 +1,5 @@
 # GDT-IDs
-Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein sollte. Für GeriGDT ist die ID GERI_GDT voreingestellt. Die Praxis-EDV-ID muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems eingetragen werden.
+Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein sollte. Für GeriGDT ist die ID GERI_GDT voreingestellt. Die Praxis-EDV-ID muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems eingetragen werden. Besteht im Praxisverwaltungssystem keine Möglichkeit, eine GDT-ID einzutragen, kann das Textfeld "Praxis-EDV" leer gelassen werden. GeriGDT prüft dann beim Empfang der GDT-Datei der Praxis-EDV nicht auf Übereinstimmung der ID.
 # Austauschverzeichnisse
 Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
 # PVS-Kürzel für Austauschdateien

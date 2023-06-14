@@ -11,3 +11,4 @@ Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzc
 
 # Beispiel
 ![gdtEinstellungen](https://user-images.githubusercontent.com/97043467/236494012-96181a4f-4379-48c1-a1c6-fcad9a849ed6.png)
+![Unbenannt](https://github.com/retconx/gerigdt/assets/97043467/a1d52037-41c8-4b69-aef5-62469a5b81a9)

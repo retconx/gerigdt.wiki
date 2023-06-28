@@ -8,4 +8,5 @@ Wählen Sie hier, welche Einstellungen im- bzw. exportiert werden sollen.
 
 # Beispiele
 ![importieren](https://github.com/retconx/gerigdt/assets/97043467/d3d50ac6-923a-4041-b58d-1e572b7cada5)
+
 ![exportieren](https://github.com/retconx/gerigdt/assets/97043467/0a515462-9934-4a80-a83c-db92535ac8e3)

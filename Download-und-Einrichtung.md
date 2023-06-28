@@ -15,4 +15,4 @@ Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebi
 
 # 3. Grundeinstellungen
 Nach dem erstmaligen Start von GeriGDT besteht die Möglichkeit, sämtliche Grundeinstellungen vorzunehmen. Siehe hierzu die folgenden Wiki-Punkte.
-Alternativ können die Grundeinstellungen auch aus einer bereits bestehenden Konfiguration importiert werden (siehe [hier](https://github.com/retconx/gerigdt/wiki/Einstellungen-importieren--und-exportieren)).
+Alternativ können die Grundeinstellungen auch aus einer bereits bestehenden Konfiguration importiert werden (siehe unter [Einstellungen importieren und exportieren](https://github.com/retconx/gerigdt/wiki/Einstellungen-importieren--und-exportieren)).

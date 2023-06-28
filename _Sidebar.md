@@ -1,4 +1,4 @@
-# Inhalt
+# Inhalt`gg`
 
 * [Home](https://github.com/retconx/gerigdt/wiki)
 

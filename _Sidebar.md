@@ -19,5 +19,3 @@
 * [Spezifische GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/Spezifische-GDT-Einstellungen)
 
 * [Kosten](https://github.com/retconx/gerigdt/wiki/Kosten)
-
-`<span style="color:rgb(200,0,0)">Test</span>`

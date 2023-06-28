@@ -10,7 +10,7 @@
 
 * [BenutzerInnen verwalten](https://github.com/retconx/gerigdt/wiki/BenutzerInnen-verwalten)
 
-* [Im-/ Exportieren](https://github.com/retconx/gerigdt/wiki/ImExportieren)
+* [Im-/ Exportieren](https://github.com/retconx/gerigdt/wiki/Einstellungen-Im--und-Exportieren)
 
 * [Anwendung](https://github.com/retconx/gerigdt/wiki/Anwendung)
 

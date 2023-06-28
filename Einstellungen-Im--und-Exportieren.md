@@ -3,7 +3,7 @@
 # Import/Export
 Wählen Sie hier, ob Sie Einstellungen im- oder exportieren möchten.
 
-# Zu importierende/exportierend Einstellungen
+# Zu importierende/exportierende Einstellungen
 Wählen Sie hier, welche Einstellungen im- bzw. exportiert werden sollen.
 
 # Beispiele

@@ -1,1 +1,7 @@
-...
+Über diesen Menüpunkt kann die GeriGDT-Konfiguration bestehend aus den allgemeinen Einstellungen, den GDT-Einstellungen, den angelegten BenutzerInnen sowie der LANR und dem Lizenzschlüssel vollständig oder teilweise in eine Datei exportiert werden. Wird GeriGDT auf mehreren PCs innerhalb einer Arztpraxis verwendet, muss eine manuelle Konfiguration nur auf einem PC erfolgen. Auf den übrigen PCs kann die Konfiguration durch Import dieser Datei erfolgen.
+
+# Import/Export
+Wählen Sie hier, ob Sie Einstellungen im- oder exportieren möchten.
+![importieren](https://github.com/retconx/gerigdt/assets/97043467/d3d50ac6-923a-4041-b58d-1e572b7cada5)
+
+![exportieren](https://github.com/retconx/gerigdt/assets/97043467/0a515462-9934-4a80-a83c-db92535ac8e3)

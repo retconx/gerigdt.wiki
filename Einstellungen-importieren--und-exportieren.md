@@ -4,7 +4,7 @@
 Wählen Sie hier, ob Sie Einstellungen im- oder exportieren möchten.
 
 # Zu importierende/exportierende Einstellungen
-Wählen Sie hier, welche Einstellungen im- bzw. exportiert werden sollen.
+Wählen Sie hier, welche Einstellungen importiert bzw. exportiert werden sollen.
 
 # Beispiele
 ![importieren](https://github.com/retconx/gerigdt/assets/97043467/d3d50ac6-923a-4041-b58d-1e572b7cada5)

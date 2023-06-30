@@ -18,4 +18,6 @@
 
 * [Spezifische GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/Spezifische-GDT-Einstellungen)
 
+* Update
+
 * [Kosten](https://github.com/retconx/gerigdt/wiki/Kosten)

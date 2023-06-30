@@ -1,4 +1,4 @@
-Bei jedem Start prüft GeriGDT, ob auf Github eine neuere Version vorliegt und weist gegebenenfalls darauf hin.
+Bei jedem Start prüft GeriGDT, ob auf Github eine neuere Version verfügbar ist und weist gegebenenfalls darauf hin.
 # Durchführung eines Updates unter Windows
 1. Download der aktuellen entsprechenden [Zip-Datei](https://github.com/retconx/gerigdt/releases)
 2. Entpacken der Zip-Datei in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben

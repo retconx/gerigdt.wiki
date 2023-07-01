@@ -1,3 +1,3 @@
 Selbst als Hausarzt tätig, stelle ich GeriGDT meinen KollegInnen kostenlos mit der Idee zur Verfügung, dem zunehmend zeitintensiven bürokratischen Aufwand im Praxisalltag zum Wohle unserer PatientInnen etwas zu begegnen.
-<br /><br />Falls Ihnen GeriGDT gefällt und/oder nutzt, besteht die Möglichkeit einer Spende als Aufwandsentschädigung. Die Bezahlmöglichkeiten finden Sie ganz unten auf der [GDT-Tools Homepage](https://www.gdttools.de/#spende). Dankeschön! &#128521;
+<br /><br />Falls Ihnen GeriGDT gefällt bzw. Ihren Praxisalltag etwas erleichtert, besteht die Möglichkeit einer Spende als Aufwandsentschädigung. Die Bezahlmöglichkeiten finden Sie ganz unten auf der [GDT-Tools Homepage](https://www.gdttools.de/#spende). Dankeschön! &#128521;
 <br /><br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)

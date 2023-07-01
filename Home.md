@@ -1,7 +1,7 @@
 **Willkommen im GeriGDT Wiki**
 
 GeriGDT ist eine eigenständig lauffähige Software zur elektronischen Dokumentation des geriatrischen Basisassessments via GDT-Schnittstelle in ein beliebiges Praxisverwaltungssystem.
-<br />**Hinweis: GeriGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung in Folge der Anwendung entsehen.**
+<br />**Hinweis: GeriGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung in Folge der Anwendung entstehen sollten.**
 
 Bitte wählen Sie in der Sidebar rechts…
 

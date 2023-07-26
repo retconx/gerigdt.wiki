@@ -6,6 +6,7 @@ GeriGDT ist eine eigenständig unter Windows und MacOS lauffähige Software zur 
 Bitte wählen Sie in der Sidebar rechts…
 
 <br />_Screenshot Assessmentformular_ (MacOS):
-![screenshotMacOs](https://user-images.githubusercontent.com/97043467/236601584-ac142887-f63f-4ff3-a135-e42eff3a3265.png)
+![screenshotMacOs](https://github.com/retconx/gerigdt/assets/97043467/71eec92b-3807-4280-8183-31478823df62)
 <br />_Assessment als PDF_:
-<br />![geriass_temp](https://user-images.githubusercontent.com/97043467/236945614-72c5d85f-d95d-4a63-9de5-8a2cb33fd9dd.jpg)
+<br />
+![geriass_temp](https://github.com/retconx/gerigdt/assets/97043467/08b37819-5563-4683-b3b0-7168200188a9)

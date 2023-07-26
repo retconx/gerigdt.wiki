@@ -9,6 +9,7 @@ Zur Übermittlung des Assessments an das Praxisverwaltungssystem verwendet GeriG
 * 6221: Ergebnis Timed "Up and Go"(Fremdbefund)
 * 6221: Ergebnis Kognitive Funktion (Fremdbefund)
 * 6221: Ergebnis Pflegegrad (Fremdbefund)
+* 6221: Erstellte Verfügungen/Vollmachten (Fremdbefund)
 
 ## Benutzerspezifische Einstellungen - config.ini
 Damit benutzerspezifischen Einstellungen wie beispielsweise die GDT-Schnittstellenkonfiguration durch ein GeriGDT-Update nicht verloren gehen, werden diese in der Datei config.ini außerhalb des Programmordners bzw. des .app-Bundles gesichert:

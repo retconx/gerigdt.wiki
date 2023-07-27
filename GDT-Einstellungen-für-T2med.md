@@ -1,6 +1,6 @@
 Über "Externe Aufträge" in der blauen Leiste links, dann "Geräteverwaltung" in der braunen Leiste rechts (Administratorrechte erforderlich) gelangen Sie in die Geräteverwaltung. Legen Sie über "Neu" in der braunen Leiste rechts ein neues Gerät an und konfigurieren Sie dieses wie folgt:
 <br /><br />
-![t2med_GerätUndMessung](https://user-images.githubusercontent.com/97043467/236612062-704d56e5-7f49-418e-9f2d-af65a3722cbe.png)
+![t2med_GeraetUndMessung](https://github.com/retconx/gerigdt/assets/97043467/6fbb83ee-a0ed-4763-9a8f-d0601fd521ff)
 ![t2med_Geräteanbindung](https://user-images.githubusercontent.com/97043467/236612066-9d71547f-74a1-4f72-9a56-64055e98f917.png)
 ![t2med_UebernahmeVonBefunden](https://github.com/retconx/gerigdt/assets/97043467/00d9c32c-5c38-49d6-8b38-f7323cbd64bf)
 <br /><br />**Wichtiger Hinweis für MacOS-NutzerInnen:** Läuft der T2med-Client auf einem Apple-PC muss bei der Geräteanbindung als Programm /usr/bin/open eingetragen werden. Der Pfad zum eigentlichen Programm, in diesem Fall also zu GeriGDT.app, wird als Parameter eingetragen:

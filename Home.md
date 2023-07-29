@@ -3,7 +3,7 @@
 GeriGDT ist eine eigenständig unter Windows und MacOS lauffähige Software zur elektronischen Dokumentation des geriatrischen Basisassessments via GDT-Schnittstelle in ein beliebiges Praxisverwaltungssystem.
 <br />**Hinweis: GeriGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen innerhalb des Betriebssystems (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.**
 
-https://github.com/retconx/gerigdt/assets/97043467/a0933c02-877d-436c-a864-e187dee57eaf
+(https://github.com/retconx/gerigdt/assets/97043467/a0933c02-877d-436c-a864-e187dee57eaf)s
 
 Bitte wählen Sie in der Sidebar rechts…
 

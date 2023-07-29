@@ -4,7 +4,7 @@ GeriGDT ist eine eigenständig unter Windows und MacOS lauffähige Software zur 
 <br />**Hinweis: GeriGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen innerhalb des Betriebssystems (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.**
 
 
-https://github.com/retconx/gerigdt/assets/97043467/a0933c02-877d-436c-a864-e187dee57eaf
+![22](https://github.com/retconx/gerigdt/assets/97043467/a0933c02-877d-436c-a864-e187dee57eaf)
 
 Bitte wählen Sie in der Sidebar rechts…
 

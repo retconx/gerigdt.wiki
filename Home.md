@@ -5,8 +5,7 @@ GeriGDT ist eine eigenständig unter Windows und MacOS lauffähige Software zur 
 
 Bitte wählen Sie in der Sidebar rechts…
 
-<br /> <br />Assessmentbeispiel mit T2med:
-<br />
+Assessmentbeispiel mit T2med:
 
 https://github.com/retconx/gerigdt/assets/97043467/464e4d53-3ad7-46f7-945c-7990bfb9e152
 

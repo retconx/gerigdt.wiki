@@ -18,5 +18,6 @@ Falls vom PVS bei der Untersuchungsanforderung Körpergröße und -gewicht über
 > <sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann. Der Lizenzschlüssel kann per E-Mail unter [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20GeriGDT) angefordert werden. Bitte geben Sie in dieser E-Mail Ihre lebenslange Arztnummer (LANR) an, gerne auch Ihre Praxisadresse und das verwendete Praxisverwaltungssystem.
  
 # Beispiel
-![allgemeineEinstellungen](https://user-images.githubusercontent.com/97043467/236494188-6dd79af4-7cdc-4854-a48b-cf311f5dfcff.png)
+![Unbenannt](https://github.com/retconx/gerigdt/assets/97043467/28a5778d-268d-43f9-83b3-bbb6ec685fc9)
+
 

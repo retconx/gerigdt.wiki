@@ -3,7 +3,7 @@
 # Dokumentationsverwaltung<sup>1)</sup>
 ## Archivierungsverzeichnis
 Verzeichnis, in das die Assessments gespeichert werden bei zukünftigen Dokumentationen für das Vor-Ausfüllen des Assessmentformulars zur Verfügung zu stehen.
-<br />**Wichtiger Hinweis:** Die Austauschverzeichnisse müssen sich vom Programmverzeichnis unterscheiden.
+<br />**Wichtiger Hinweis:** Das Archivierungsverzeichnis muss sich vom Programmverzeichnis unterscheiden.
 
 ## Vorherige Dokumentation laden
 Bei gesetztem Häkchen sucht GeriGDT nach dem Programmstart im oben angegebenen Archivierungsverzeichnis, ob frühere Assessments zum Vor-Ausfüllen des Assessmentformulars zur Verfügung stehen.

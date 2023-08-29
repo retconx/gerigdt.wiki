@@ -2,7 +2,7 @@
 
 # Dokumentationsverwaltung<sup>1)</sup>
 ## Archivierungsverzeichnis
-Verzeichnis, in das die Assessments gespeichert werden bei zukünftigen Dokumentationen für das Vor-Ausfüllen des Assessmentformulars zur Verfügung zu stehen.
+Verzeichnis, in das die Assessments gespeichert werden bei zukünftigen Dokumentationen für das Vor-Ausfüllen des Assessmentformulars zur Verfügung zu stehen. Bei Verwendung von GeriGDT auf mehreren PCs innerhalb eines Netzwerkes empfiehlt sich die Auswahl einer Netzwerkfreigabe, so dass von allen PCs auf die gespeicherten Assessmentdaten zugegriffen werden kann.
 <br />**Wichtiger Hinweis:** Das Archivierungsverzeichnis muss sich vom Programmverzeichnis unterscheiden.
 
 ## Vorherige Dokumentation laden

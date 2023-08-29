@@ -16,9 +16,9 @@
 
 * [Technische Details](https://github.com/retconx/gerigdt/wiki/Technische-Details)
 
-* [PVS-spezifische GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/Spezifische-GDT-Einstellungen)
-    * [T2med](https://github.com/retconx/gerigdt/wiki/GDT-Einstellungen-für-T2med)
-
 * [Update](https://github.com/retconx/gerigdt/wiki/Update)
 
 * [Kosten](https://github.com/retconx/gerigdt/wiki/Kosten)
+
+* [PVS-spezifische GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/Spezifische-GDT-Einstellungen)
+    * [T2med](https://github.com/retconx/gerigdt/wiki/GDT-Einstellungen-für-T2med)

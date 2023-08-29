@@ -16,7 +16,7 @@
 
 * [Technische Details](https://github.com/retconx/gerigdt/wiki/Technische-Details)
 
-* [Spezifische GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/Spezifische-GDT-Einstellungen)
+* [PVS-spezifische GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/Spezifische-GDT-Einstellungen)
     * [T2med](https://github.com/retconx/gerigdt/wiki/GDT-Einstellungen-für-T2med)
 
 * [Update](https://github.com/retconx/gerigdt/wiki/Update)

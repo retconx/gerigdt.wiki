@@ -22,6 +22,7 @@ In diesem Textfeld kann die Bezeichnung, unter der das von GeriGDT erstellte PDF
 > <sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann. Der Lizenzschlüssel kann per E-Mail unter [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20GeriGDT) angefordert werden. Bitte geben Sie in dieser E-Mail Ihre lebenslange Arztnummer (LANR) an, gerne auch Ihre Praxisadresse und das verwendete Praxisverwaltungssystem.
  
 # Beispiel
-![Unbenannt](https://github.com/retconx/gerigdt/assets/97043467/28a5778d-268d-43f9-83b3-bbb6ec685fc9)
+![allgemein](https://github.com/retconx/gerigdt/assets/97043467/dc364d48-8835-45d5-ac0d-b60f93aac6d1)
+
 
 

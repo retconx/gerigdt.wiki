@@ -11,4 +11,5 @@ https://github.com/retconx/gerigdt/assets/97043467/464e4d53-3ad7-46f7-945c-7990b
 ![screenshotMacOs](https://github.com/retconx/gerigdt/assets/97043467/71eec92b-3807-4280-8183-31478823df62)
 <br />_Automatisch erzeugte PDF-Datei_:
 <br />
-![geriass_temp](https://github.com/retconx/gerigdt/assets/97043467/08b37819-5563-4683-b3b0-7168200188a9)
+![pdf](https://github.com/retconx/gerigdt/assets/97043467/242cda5e-70fa-49f5-b5b6-c134601d0522)
+

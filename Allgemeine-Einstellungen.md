@@ -16,7 +16,7 @@ Bei gesetztem Häkchen erstellt GeriGDT ein A4-seitiges PDF-Dokument des Assessm
 Falls vom PVS bei der Untersuchungsanforderung Körpergröße und -gewicht übermittelt werden (GDT-Feldkennungen 3622 und 3623), werden diese bei gesetztem Häkchen zur Berechnung des Body-Mass-Index (BMI) verwendet und auf das PDF-Dokument übernommen.
 
 ## Benutzername/Einrichtungsname übernehmen
-Bei jeweils gesetztem Häkchen werden der in der BenutzerInnenverwaltung angegebene Einrichtungsname und/oder der Name des/der Durchführenden auf das PDF-Dokument übernommen.
+Bei jeweils gesetztem Häkchen werden der in der BenutzerInnenverwaltung angegebene Einrichtungsname und/oder der Name der durchführenden Person auf das PDF-Dokument übernommen.
 
 ## PDF-Bezeichnung in Karteikarte
 In diesem Textfeld kann die Bezeichnung, unter der das von GeriGDT erstellte PDF-Dokument in der Karteikarte gespeichert wird, festgelegt werden. Standardmäßig wird die Bezeichnung "Geriatrisches Basisassessment" verwendet.

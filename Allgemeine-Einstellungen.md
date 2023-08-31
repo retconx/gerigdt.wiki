@@ -1,4 +1,5 @@
-**Wichtiger Hinweis:** Damit Änderungen der allgemeinen Einstellungen zuverlässig wirksam werden, sollte GeriGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird angezeigt.
+## Wichtiger Hinweis für die Nutzung von GeriGDT auf mehreren Arbeitsplatz-PCs innerhalb eines Praxisnetzwerks: ##
+dd
 
 # Dokumentationsverwaltung<sup>1)</sup>
 ## Archivierungsverzeichnis

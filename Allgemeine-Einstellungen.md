@@ -1,4 +1,4 @@
-###Wichtiger Hinweis :###
+### Wichtiger Hinweis: ###
 Für die Verwendung 
 
 # Dokumentationsverwaltung<sup>1)</sup>

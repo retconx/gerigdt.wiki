@@ -1,5 +1,5 @@
 ### Wichtiger Hinweis: ###
-Für die Verwendung 
+Für die Verwendung von GeriGDT auf mehreren Arbeitsplatz-PCs innerhalb eines Praxisnetzwerks ist das Verständnis der allgemeinen Funktionsweise hinsichtlich GDT-Dateiaustausch und Archivierung der Assessmentdaten sinnvoll. Das GeriGDT-Programmverzeichnis befindet sich **lokal** auf jedem beteiligten Arbeitsplatz-PC. Der GDT-Austausch mit dem Praxisverwaltungssystem findet über ebenfalls **lokal** statt. Hierfür kann ein einzelnes Verzeichnis oder zwei für Im- und Export getrennte Verzeichnisse gewählt werden. Das Archivierungsverzeichnis, in dem die geriatrischen Assessments für den Abruf bei der Folgedokumentation gespeichert werden sollte sich auf einer **Netzwerkfreigabe auf dem Server**, also einem von allen beteiligten Arbeitsplatz-PCs zugänglichen Verzeichnis befinden.
 
 # Dokumentationsverwaltung<sup>1)</sup>
 ## Archivierungsverzeichnis

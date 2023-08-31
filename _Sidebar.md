@@ -4,9 +4,9 @@
 
 * [Download und Einrichtung](https://github.com/retconx/gerigdt/wiki/Download-und-Einrichtung)
 
-* [GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/GDT-Einstellungen)
-
 * [Allgemeine Einstellungen](https://github.com/retconx/gerigdt/wiki/Allgemeine-Einstellungen)
+
+* [GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/GDT-Einstellungen)
 
 * [BenutzerInnen verwalten](https://github.com/retconx/gerigdt/wiki/BenutzerInnen-verwalten)
 

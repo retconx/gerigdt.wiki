@@ -1,4 +1,4 @@
-## Wichtiger Hinweis für die Nutzung von GeriGDT auf mehreren Arbeitsplatz-PCs innerhalb eines Praxisnetzwerks: ##
+### Wichtiger Hinweis für die Nutzung von GeriGDT auf mehreren Arbeitsplatz-PCs innerhalb eines Praxisnetzwerks: ###
 dd
 
 # Dokumentationsverwaltung<sup>1)</sup>

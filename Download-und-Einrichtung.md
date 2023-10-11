@@ -16,7 +16,7 @@ Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebi
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 ## Linux
-tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt" gestartet werden.
+Tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt" gestartet werden.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen

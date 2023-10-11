@@ -8,3 +8,7 @@ Hinweis: **Ab Version 3.10.1** müssen sich im Programmverzeichnis nur noch die 
 1. Download der aktuellen entsprechenden [Zip-Datei](https://github.com/retconx/gerigdt/releases)
 2. Entpacken der Zip-Datei (Doppelklick)
 3. Kopieren/Verschieben des .app-Bundles in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
+
+# Durchführung eines Updates unter Linux
+1. Download der aktuellen [tar.xz-Datei](https://github.com/retconx/gerigdt/releases)
+2. Entpacken der tar.xz-Datei in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben

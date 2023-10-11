@@ -3,6 +3,8 @@
 https://github.com/retconx/gerigdt/releases/download/v3.10.0/GeriGDT.zip
 ## MacOS
 https://github.com/retconx/gerigdt/releases/download/v3.10.0/GeriGDT.app.zip
+## Linux
+...
 
 # 2. Zip-Dateien entpacken
 ## Windows
@@ -12,6 +14,9 @@ Zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann Ge
 ## MacOS
 Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebigen Ordner kopiert werden, z. B. "Programme".
 <br />**Ein Installationsprozess ist nicht erforderlich.**
+
+## Linux
+...
 
 # 3. Grundeinstellungen
 Nach dem erstmaligen Start von GeriGDT besteht die Möglichkeit, sämtliche Grundeinstellungen vorzunehmen. Siehe hierzu die folgenden Wiki-Punkte.

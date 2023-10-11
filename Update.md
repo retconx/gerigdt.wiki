@@ -10,5 +10,5 @@ Bei jedem Start prüft GeriGDT, ob auf Github eine neuere Version verfügbar ist
 3. Kopieren/Verschieben des .app-Bundles in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
 
 # Durchführung eines Updates unter Linux
-1. Download der aktuellen [tar.xz-Datei](https://github.com/retconx/gerigdt/releases)
+1. Download der aktuellen [Tar.xz-Datei](https://github.com/retconx/gerigdt/releases)
 2. Entpacken der tar.xz-Datei in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben

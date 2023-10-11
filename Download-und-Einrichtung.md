@@ -1,10 +1,10 @@
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/gerigdt/releases/download/v3.10.0/GeriGDT.zip
+https://github.com/retconx/gerigdt/releases/download/v3.10.1/GeriGDT.zip
 ## MacOS
-https://github.com/retconx/gerigdt/releases/download/v3.10.0/GeriGDT.app.zip
+https://github.com/retconx/gerigdt/releases/download/v3.10.1/GeriGDT.app.zip
 ## Linux
-...
+https://github.com/retconx/gerigdt/releases/download/v3.10.1/GeriGDT.tar.xz
 
 # 2. Zip-Dateien entpacken
 ## Windows
@@ -16,7 +16,8 @@ Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebi
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 ## Linux
-...
+tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt" gestartet werden.
+<br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen
 Nach dem erstmaligen Start von GeriGDT besteht die Möglichkeit, sämtliche Grundeinstellungen vorzunehmen. Siehe hierzu die folgenden Wiki-Punkte.

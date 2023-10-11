@@ -1,14 +1,14 @@
 Bei jedem Start prüft GeriGDT, ob auf Github eine neuere Version verfügbar ist und weist gegebenenfalls darauf hin.
 # Durchführung eines Updates unter Windows
-1. Download der aktuellen entsprechenden [Zip-Datei](https://github.com/retconx/gerigdt/releases)
-2. Entpacken der Zip-Datei in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
+1. Download der aktuellen entsprechenden [zip-Datei](https://github.com/retconx/gerigdt/releases)
+2. Entpacken der zip-Datei in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
 
 **Hinweis ab Version 3.10.1** müssen sich im Programmverzeichnis nur noch die Datei "gerigdt.exe" sowie das Verzeichnis "_internal" befinden. Alle anderen Dateien und Verzeichnisse können entfernt werden.
 # Durchführung eines Updates unter MacOS
-1. Download der aktuellen entsprechenden [Zip-Datei](https://github.com/retconx/gerigdt/releases)
-2. Entpacken der Zip-Datei (Doppelklick)
+1. Download der aktuellen entsprechenden [zip-Datei](https://github.com/retconx/gerigdt/releases)
+2. Entpacken der zip-Datei (Doppelklick)
 3. Kopieren/Verschieben des .app-Bundles in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
 
 # Durchführung eines Updates unter Linux
-1. Download der aktuellen [Tar.xz-Datei](https://github.com/retconx/gerigdt/releases)
+1. Download der aktuellen [tar.xz-Datei](https://github.com/retconx/gerigdt/releases)
 2. Entpacken der tar.xz-Datei in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben

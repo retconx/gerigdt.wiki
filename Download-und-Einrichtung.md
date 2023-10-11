@@ -6,17 +6,17 @@ https://github.com/retconx/gerigdt/releases/download/v3.10.1/GeriGDT.app.zip
 ## Linux
 https://github.com/retconx/gerigdt/releases/download/v3.10.1/GeriGDT.tar.xz
 
-# 2. Zip-Dateien entpacken
+# 2. zip-Dateien entpacken
 ## Windows
-Zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt.exe" gestartet werden.
+zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt.exe" gestartet werden.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 ## MacOS
-Zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebigen Ordner kopiert werden, z. B. "Programme".
+zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebigen Ordner kopiert werden, z. B. "Programme".
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 ## Linux
-Tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt" gestartet werden.
+tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt" gestartet werden.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen

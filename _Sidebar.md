@@ -18,6 +18,9 @@
 
 * [Update](https://github.com/retconx/gerigdt/wiki/Update)
 
+
+* [Deinstallation](https://github.com/retconx/gerigdt/wiki/Update)
+
 * [Kosten](https://github.com/retconx/gerigdt/wiki/Kosten)
 
 * [PVS-spezifische GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/Spezifische-GDT-Einstellungen)

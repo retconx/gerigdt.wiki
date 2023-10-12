@@ -18,8 +18,7 @@
 
 * [Update](https://github.com/retconx/gerigdt/wiki/Update)
 
-
-* [Deinstallation](https://github.com/retconx/gerigdt/wiki/Update)
+* [Deinstallation](https://github.com/retconx/gerigdt/wiki/Deinstallation)
 
 * [Kosten](https://github.com/retconx/gerigdt/wiki/Kosten)
 

@@ -1,6 +1,6 @@
 ## Deinstallation von GeriGDT
 Da kein Installationsprozess erfolgt, kann GeriGDT sehr einfach durch
-* Löschen des Programmordners (Windows) bzw. des .app-Bundels (MacOS),
+* Löschen des Programmordners (Windows/Linux) bzw. des .app-Bundels (MacOS),
 * Löschen des im Einstellungsmenüpunkt "Allgemeine Einstellungen" festgelegten Archivierungsverzeichnisses sowie
 * Löschen der Datei "config.ini" vollständig entfernt werden. Diese befindet sich im Verzeichnis:
   * %localappdata%\gerigdt (Windows)

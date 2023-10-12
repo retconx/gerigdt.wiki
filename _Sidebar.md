@@ -14,7 +14,7 @@
 
 * [Anwendung](https://github.com/retconx/gerigdt/wiki/Anwendung)
 
-* [Technische Details](https://github.com/retconx/gerigdt/wiki/Technische-Details)
+* [Technische Details](https://github.com/retconx/gerigdt/wiki/Technische-Details)/Deinstallation
 
 * [Update](https://github.com/retconx/gerigdt/wiki/Update)
 

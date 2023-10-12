@@ -15,11 +15,3 @@ Zur Übermittlung des Assessments an das Praxisverwaltungssystem verwendet GeriG
 Damit benutzerspezifischen Einstellungen wie beispielsweise die GDT-Schnittstellenkonfiguration durch ein GeriGDT-Update nicht verloren gehen, werden diese in der Datei config.ini außerhalb des Programmordners bzw. des .app-Bundles gesichert:
 * Windows: %localappdata%\gerigdt\config.ini
 * MacOS/Linux: /Users/&#x003c;username&#x003e;/.config/gerigdt/config.ini
-
-## Deinstallation von GeriGDT
-Da kein Installationsprozess erfolgt, kann GeriGDT sehr einfach durch
-* Löschen des Programmordners (Windows) bzw. des .app-Bundels (MacOS),
-* Löschen des im Einstellungsmenüpunkt "Allgemeine Einstellungen" festgelegten Archivierungsverzeichnisses sowie
-* Löschen der Datei "config.ini" vollständig entfernt werden. Diese befindet sich im Verzeichnis:
-  * %localappdata%\gerigdt (Windows)
-  * /Users/&#x003c;username&#x003e;/.config/gerigdt (MacOS/Linux)

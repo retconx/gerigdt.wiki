@@ -6,7 +6,7 @@ Für die Verwendung von GeriGDT auf mehreren Arbeitsplatz-PCs innerhalb eines Pr
 
 # Dokumentationsverwaltung<sup>1)</sup>
 ## Archivierungsverzeichnis
-Verzeichnis, in dem die Assessments gespeichert werden bei zukünftigen Dokumentationen für das Vor-Ausfüllen des Assessmentformulars zur Verfügung zu stehen. Bei Verwendung von GeriGDT auf mehreren PCs innerhalb eines Netzwerkes empfiehlt sich die Auswahl einer Netzwerkfreigabe, so dass von allen PCs auf die gespeicherten Assessmentdaten zugegriffen werden kann.
+Verzeichnis, in dem die Assessments gespeichert werden und bei zukünftigen Dokumentationen für das Vor-Ausfüllen des Assessmentformulars zur Verfügung zu stehen. Bei Verwendung von GeriGDT auf mehreren PCs innerhalb eines Netzwerkes empfiehlt sich die Auswahl einer Netzwerkfreigabe, so dass von allen PCs auf die gespeicherten Assessmentdaten zugegriffen werden kann.
 <br />**Wichtiger Hinweis:** Das Archivierungsverzeichnis muss sich vom Programmverzeichnis unterscheiden und darf sich nicht innerhalb des Programmverzeichnisses befinden.
 
 ## Vorherige Dokumentation laden

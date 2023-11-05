@@ -11,5 +11,6 @@ https://github.com/retconx/gerigdt/assets/97043467/464e4d53-3ad7-46f7-945c-7990b
 ![screenshotMacOs](https://github.com/retconx/gerigdt/assets/97043467/71eec92b-3807-4280-8183-31478823df62)
 <br />_Automatisch erzeugte PDF-Datei_:
 <br />
-![pdf](https://github.com/retconx/gerigdt/assets/97043467/242cda5e-70fa-49f5-b5b6-c134601d0522)
+<img width="948" alt="Bildschirmfoto 2023-11-05 um 20 53 04" src="https://github.com/retconx/gerigdt/assets/97043467/8b2f36f2-4e1c-4a77-8462-df3eae4d32b5">
+
 

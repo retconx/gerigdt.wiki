@@ -5,8 +5,8 @@ Bei jedem Start prüft GeriGDT, ob auf Github eine neuere Version verfügbar ist
 
 **Hinweis: Ab Version 3.10.1** müssen sich im Programmverzeichnis nur noch die Datei "gerigdt.exe" sowie das Verzeichnis "_internal" befinden. Alle anderen Dateien und Verzeichnisse können entfernt werden.
 # Durchführung eines Updates unter MacOS
-1. Download der aktuellen entsprechenden [zip-Datei](https://github.com/retconx/gerigdt/releases)
-2. Entpacken der zip-Datei (Doppelklick)
+1. Download der aktuellen entsprechenden [app.zip-Datei](https://github.com/retconx/gerigdt/releases)
+2. Entpacken der app.zip-Datei (Doppelklick)
 3. Kopieren/Verschieben des .app-Bundles in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
 
 # Durchführung eines Updates unter Linux

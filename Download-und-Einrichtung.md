@@ -14,7 +14,7 @@ zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann Ge
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 ## MacOS
-zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebigen Ordner kopiert werden, z. B. "Programme".
+app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen beliebigen Ordner kopiert werden, z. B. "Programme".
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 ## Linux

@@ -5,7 +5,10 @@ GeriGDT ist eine eigenständig plattformunabhängig lauffähige Software zur ele
 
 Assessmentbeispiel-Video mit T2med:
 
-https://github.com/retconx/gerigdt/assets/97043467/464e4d53-3ad7-46f7-945c-7990bfb9e152
+
+https://github.com/retconx/gerigdt/assets/97043467/b33c9b3e-4c0d-44c2-b47a-e6f578fa415a
+
+
 
 <br />_Screenshot Assessmentformular_ (MacOS):
 ![screenshotMacOs](https://github.com/retconx/gerigdt/assets/97043467/71eec92b-3807-4280-8183-31478823df62)

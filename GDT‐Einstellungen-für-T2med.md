@@ -9,4 +9,5 @@
 ![Screenshot 2024-01-07 222804](https://github.com/retconx/gerigdt/assets/97043467/bd66f265-8db9-455d-a2f8-ce32baf549c2)
 
 <br /><br />**Wichtiger Hinweis für MacOS-NutzerInnen:** Läuft der T2med-Client auf einem Apple-PC, muss bei der Geräteanbindung als Programm /usr/bin/open eingetragen werden. Der Pfad zum eigentlichen Programm, in diesem Fall also zu InrGDT.app, wird als Parameter eingetragen:
-![Bild 08 05 23 um 16 22](https://user-images.githubusercontent.com/97043467/236923597-08d53fd0-1890-4353-acd3-5c949df086b7.jpg)
+![Bildschirmfoto 2024-01-07 um 22 31 51](https://github.com/retconx/gerigdt/assets/97043467/fed2b8f3-f48d-4dbc-a579-73163a87942e)
+

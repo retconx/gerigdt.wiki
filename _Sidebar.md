@@ -6,7 +6,7 @@
 
 * [Allgemeine Einstellungen](https://github.com/retconx/gerigdt/wiki/Allgemeine-Einstellungen)
 
-* [GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/GDT-Einstellungen)
+* [GDT-Einstellungen](https://github.com/retconx/gerigdt/wiki/GDT%E2%80%90Einstellungen)
 
 * [BenutzerInnen verwalten](https://github.com/retconx/gerigdt/wiki/BenutzerInnen-verwalten)
 

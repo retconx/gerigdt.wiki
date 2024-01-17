@@ -2,7 +2,7 @@
 <br /><br />
 ![Screenshot 2024-01-07 222633](https://github.com/retconx/gerigdt/assets/97043467/89b43e29-e63a-4edf-a2cf-e71b720c0abe)
 
-![Screenshot 2024-01-07 222700](https://github.com/retconx/gerigdt/assets/97043467/54194aa1-f15a-4eab-af49-4643a5427333)
+![screenshotGeri](https://github.com/retconx/gerigdt/assets/97043467/2c83218d-f664-4990-b72a-d7a94e4a4cfc)
 
 ![Screenshot 2024-01-07 222742](https://github.com/retconx/gerigdt/assets/97043467/ccc50731-a0a7-4804-8902-d830ce2dcee8)
 

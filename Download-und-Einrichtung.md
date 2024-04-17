@@ -1,3 +1,6 @@
+**Wichtiger Hinweis:**
+* GeriGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
+
 # 1. Release-Download:
 ## Windows
 https://github.com/retconx/gerigdt/releases/download/v3.10.4/GeriGDT.zip

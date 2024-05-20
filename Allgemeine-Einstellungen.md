@@ -25,9 +25,15 @@ Bei jeweils gesetztem Häkchen werden der in der BenutzerInnenverwaltung angegeb
 ## PDF-Bezeichnung in Karteikarte
 In diesem Textfeld kann die Bezeichnung, unter der das von GeriGDT erstellte PDF-Dokument in der Karteikarte gespeichert wird, festgelegt werden. Standardmäßig wird die Bezeichnung "Geriatrisches Basisassessment" verwendet.
 ><sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann. Der Lizenzschlüssel kann per E-Mail unter [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20GeriGDT) angefordert werden. Bitte geben Sie in dieser E-Mail Ihre lebenslange Arztnummer (LANR) an, gerne auch Ihre Praxisadresse und das verwendete Praxisverwaltungssystem.
+
+# Update
+
+## Updater-Pfad
+Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters eingetragen werden: gdttoolsupdater.exe (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux). Nähere Informationen hierzu finden Sie im [GDT-Tools Updater Wiki](https://github.com/retconx/gdttoolsupdater/wiki).
  
 # Beispiel
-![allgemein](https://github.com/retconx/gerigdt/assets/97043467/dc364d48-8835-45d5-ac0d-b60f93aac6d1)
+![einstellungenAllgemein](https://github.com/retconx/gerigdt/assets/97043467/0ee8e948-387c-42ff-bbb4-92a6b39d84e7)
+
 
 
 

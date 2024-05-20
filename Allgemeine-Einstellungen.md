@@ -30,7 +30,10 @@ In diesem Textfeld kann die Bezeichnung, unter der das von GeriGDT erstellte PDF
 
 ## Updater-Pfad
 Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters eingetragen werden: gdttoolsupdater.exe (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux). Nähere Informationen hierzu finden Sie im [GDT-Tools Updater Wiki](https://github.com/retconx/gdttoolsupdater/wiki).
- 
+
+## Automatisch auf Update prüfen
+Ist dieses Häkchen gesetzt, prüft GeriGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
+
 # Beispiel
 ![einstellungenAllgemein](https://github.com/retconx/gerigdt/assets/97043467/0ee8e948-387c-42ff-bbb4-92a6b39d84e7)
 

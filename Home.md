@@ -13,7 +13,7 @@ https://github.com/retconx/gerigdt/assets/97043467/b33c9b3e-4c0d-44c2-b47a-e6f57
 
 
 <br />_Screenshot Assessmentformular (MacOS)_:
-![screenshotMacOs](https://github.com/retconx/gerigdt/assets/97043467/71eec92b-3807-4280-8183-31478823df62)
+![Bildschirmfoto 2024-10-30 um 06 53 44](https://github.com/user-attachments/assets/ff7924cb-ec42-4854-a3e8-ee207f7910ac)
 <br />_Automatisch erzeugte PDF-Datei_:
 <br />
 ![rrr](https://github.com/retconx/gerigdt/assets/97043467/b242f409-f262-4652-9e40-c48c2a237e71)

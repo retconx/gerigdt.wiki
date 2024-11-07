@@ -1,6 +1,6 @@
 ### Wichtiger Hinweis vorab: ###
 Für die Verwendung von GeriGDT auf mehreren Arbeitsplatz-PCs innerhalb eines Praxisnetzwerks ist das Verständnis der allgemeinen Funktionsweise hinsichtlich des GDT-Dateiaustauschs und der Archivierung der Assessmentdaten hilfreich.
-<br />Das **GeriGDT-Programmverzeichnis** (der entpackte zip-/ tar.xz-Ordner) muss sich **lokal** auf jedem beteiligten Arbeitsplatz-PC befinden. Der **GDT-Austausch** mit dem Praxisverwaltungssystem findet ebenfalls **lokal** statt. Hierfür können ein einzelnes Verzeichnis oder zwei für Im- und Export getrennte Verzeichnisse gewählt werden (funktionell macht dies keinen Unterschied). Das **Archivierungsverzeichnis**, in dem die geriatrischen Assessments für den Abruf bei der Folgedokumentation gespeichert werden, sollte sich hingegen auf einer **Netzwerkfreigabe auf dem Server** befinden, also einem von allen beteiligten Arbeitsplatz-PCs zugänglichen Verzeichnis. Die folgende Grafik zeigt die empfohlene Verzeichnisstruktur schematisch am Beispiel von zwei Arbeitsplatz-PCs:
+<br />Das **GeriGDT-Programmverzeichnis** (der entpackte zip-/ tar.xz-Ordner) muss sich **lokal** auf jedem beteiligten Arbeitsplatz-PC befinden. Der **GDT-Austausch** mit dem Praxisverwaltungssystem (PVS) findet ebenfalls **lokal** statt. Hierfür können ein einzelnes Verzeichnis oder zwei für Im- und Export getrennte Verzeichnisse gewählt werden (funktionell macht dies keinen Unterschied). Das **Archivierungsverzeichnis**, in dem die geriatrischen Assessments für den Abruf bei der Folgedokumentation gespeichert werden, sollte sich hingegen auf einer **Netzwerkfreigabe auf dem Server** befinden, also einem von allen beteiligten Arbeitsplatz-PCs zugänglichen Verzeichnis. Die folgende Grafik zeigt die empfohlene Verzeichnisstruktur schematisch am Beispiel von zwei Arbeitsplatz-PCs:
 ![verzeichnisstrukturGeriGDT](https://github.com/retconx/gerigdt/assets/97043467/62b67cec-66bd-4c6b-b86e-2ecfaee338f8)
 
 
@@ -34,8 +34,10 @@ Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters einge
 ## Automatisch auf Update prüfen
 Ist dieses Häkchen gesetzt, prüft GeriGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
 
+# Trenderstellung
+Wird auch das GDT-Tool ScoreGDT genutzt, können die letzten drei Dokumentationen des geriatrischen Basisassessments (Barthel-Index und Timed "Up an Go"-Test) als Trend dargestellt und an das PVS übertragen werden. Dazu kann hier das Verzeichnis angegeben werden, in dem die Daten für die Trenderstellung gespeichert und von ScoreGDT abgerufen werden können.
+
 # Beispiel
-![einstellungenAllgemein](https://github.com/retconx/gerigdt/assets/97043467/0ee8e948-387c-42ff-bbb4-92a6b39d84e7)
 ![einstellungenAllgemein](https://github.com/user-attachments/assets/74146a99-c330-406c-9db3-aded7ee14b67)
 
 

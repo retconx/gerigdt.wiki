@@ -36,6 +36,8 @@ Ist dieses Häkchen gesetzt, prüft GeriGDT bei jedem Programmstart, ob eine neu
 
 # Beispiel
 ![einstellungenAllgemein](https://github.com/retconx/gerigdt/assets/97043467/0ee8e948-387c-42ff-bbb4-92a6b39d84e7)
+![einstellungenAllgemein](https://github.com/user-attachments/assets/74146a99-c330-406c-9db3-aded7ee14b67)
+
 
 
 

@@ -35,7 +35,7 @@ Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters einge
 Ist dieses Häkchen gesetzt, prüft GeriGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
 
 # Trenderstellung
-Wird neben GeriGDT das GDT-Tool [ScoreGDT](https://github.com/retconx/scoregdt/wiki) genutzt, können die letzten drei Dokumentationen des geriatrischen Basisassessments (Barthel-Index und Timed "Up an Go"-Test) als Trend dargestellt und an das PVS übertragen werden. Dazu kann hier das Verzeichnis angegeben werden, in dem GeriGDT die Daten für die Trenderstellung speichert, um von ScoreGDT abgerufen werden zu können.
+Wird neben GeriGDT das GDT-Tool [ScoreGDT](https://github.com/retconx/scoregdt/wiki) genutzt, können die letzten drei Dokumentationen des geriatrischen Basisassessments (Barthel-Index und Timed "Up an Go"-Test) als Trend dargestellt und an das PVS übertragen werden. Dazu kann hier das Verzeichnis angegeben werden, in dem GeriGDT die Daten für die Trenderstellung speichert, um von ScoreGDT abgerufen werden zu können. Das Verzeichnis muss also mit dem in ScoreGDT angegebenen Trendverzeichnis identisch sein.
 
 # Beispiel
 ![einstellungenAllgemein](https://github.com/user-attachments/assets/74146a99-c330-406c-9db3-aded7ee14b67)

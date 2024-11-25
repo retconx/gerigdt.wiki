@@ -12,7 +12,7 @@ https://github.com/retconx/gerigdt/assets/97043467/b33c9b3e-4c0d-44c2-b47a-e6f57
 
 
 
-<br />_Screenshot Assessmentformular:
+<br />_Screenshot Assessmentformular_:
 ![hauptfensterFarbig](https://github.com/user-attachments/assets/38d75612-6b0b-4d77-a373-1b949cb44473)
 <br />_Automatisch erzeugte PDF-Datei_:
 <br />

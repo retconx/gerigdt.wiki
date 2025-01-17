@@ -9,7 +9,7 @@ https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT.zip
 ## MacOS
 https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT.app.zip
 ## Linux
-https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_ARM64_tar.gz
+https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_ARM64.tar.gz
 
 https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_x86_64.tar.gz
 # 2. zip-Dateien entpacken

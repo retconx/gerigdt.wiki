@@ -11,8 +11,7 @@ https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT.app.zip
 ## Linux
 https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_ARM64_tar.gz
 
-https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_x86_64_tar.gz
-
+https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_x86_64.tar.gz
 # 2. zip-Dateien entpacken
 ## Windows
 zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GeriGDT als ausführbare Datei "gerigdt.exe" gestartet werden.

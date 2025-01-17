@@ -9,8 +9,9 @@ https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT.zip
 ## MacOS
 https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT.app.zip
 ## Linux
-https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_ARM64.tar
-https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_x86_64.tar
+https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_ARM64.tar.gz
+
+https://github.com/retconx/gerigdt/releases/download/v3.13.4/GeriGDT_x86_64.tar.gz
 
 # 2. zip-Dateien entpacken
 ## Windows
@@ -23,7 +24,7 @@ app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen bel
 
 ## Linux
 1. Gegebenenfalls Abfrage der Prozessorarchitektur (ARM64 oder x86_64) z. B. mit dem Terminalbefehl "lscpu | grep -ie archit" 
-2. Je nach Prozessorarchitektur GeriGDT_ARM64.tar bzw. GeriGDT_x86_64.tar herunterladen und in einem beliebigen Verzeichnis entpacken.
+2. Je nach Prozessorarchitektur GeriGDT_ARM64.tar.gz bzw. GeriGDT_x86_64.tar.gz herunterladen und in einem beliebigen Verzeichnis entpacken.
 3. Der entpackte Ordner enthält die ausführbare Datei gerigdt.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 

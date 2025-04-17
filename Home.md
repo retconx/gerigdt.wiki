@@ -1,6 +1,7 @@
 **Willkommen im GeriGDT Wiki**
 
 GeriGDT ist eine eigenständig plattformunabhängig lauffähige Software zur elektronischen Dokumentation des geriatrischen Basisassessments (u. a. Barthel-Index und Timed "Up and Go"-Test) via GDT-Schnittstelle in ein beliebiges Praxisverwaltungssystem.
+<br />Würden Sie gerne den MAGIC-Score anwenden, bietet [ScoreGDT](https://github.com/retconx/scoregdt/wiki) diese Möglichkeit.
 
 <br />**Wichtiger Hinweis:**
 * GeriGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.

@@ -4,7 +4,7 @@
 <br />Um einen Benutzer/eine Benutzerin zu entfernen, muss das entsprechende Name-Textfeld geleert und mit dem _Ok-Button_ bestätigt werden.
 
 ## Beispiel
-![benutzer](https://github.com/retconx/gerigdt/assets/97043467/d6e6c98c-484e-4345-9b73-d488a643782a)
+<img alt="einstellungenBenutzer" src="https://github.com/user-attachments/assets/8e7320b5-6fdf-4f8a-bcae-905d7401546f" />
 
 
 

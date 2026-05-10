@@ -3,7 +3,7 @@
 
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/gerigdt/releases/download/v3.14.9/GeriGDT.zip
+https://github.com/retconx/gerigdt/releases/download/v3.14.0/GeriGDT.zip
 
 **Hinweis: Ab Version 3.10.1** müssen sich im Programmverzeichnis nur noch die Datei "gerigdt.exe" sowie das Verzeichnis "_internal" befinden. Alle anderen Dateien und Verzeichnisse können entfernt werden.
 ## MacOS
